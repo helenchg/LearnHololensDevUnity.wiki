@@ -1,4 +1,3 @@
-Some notes for myself:
 TODO: HoloLens Spatial Mapping + NavMesh at Runtime. Found this blog post in Japanese. Not the best, but will take a closer look later. https://tarukosu.hatenablog.com/entry/2017/04/23/183546 
 
 ## Notes
