@@ -1,7 +1,7 @@
 TODO: HoloLens Spatial Mapping + NavMesh at Runtime. Found this blog post in Japanese. Not the best, but will take a closer look later. https://tarukosu.hatenablog.com/entry/2017/04/23/183546 
 
 ## Notes
-The first few Hololens related tutorials were probably using scripts from the deprecated holokit sdk. The newest SDK right now is the Mixed Reality Tool Kit V2 (https://github.com/microsoft/MixedRealityToolkit-Unity) and Azure Cloud Services (cognitive services). The codes are similar, but the implementation is different, which makes everything very confusing and more time to familiarize with the core.
+The first few Hololens related tutorials were probably using scripts from the deprecated HoloToolkit sdk. The newest SDK right now is the Mixed Reality Tool Kit V2 (https://github.com/microsoft/MixedRealityToolkit-Unity) and Azure Cloud Services (cognitive services). The codes are similar, but the implementation is different, which makes everything very confusing and more time to familiarize with the core.
 My approach right now is to follow the oficial hololens 1 tutorial by Microsoft and supplement with tutorials by others on youtube. 
 ### 12/5/2019
 Currently struggling to grasp Spatial Mapping and Spatial Understanding.
